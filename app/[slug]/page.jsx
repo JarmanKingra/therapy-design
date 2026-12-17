@@ -61,15 +61,9 @@ export default async function TherapyPage({ params }) {
 
             <main>
                 <Hero business={business} commons={commons}/>
-
                 <Welcome business={business} commons={commons}/>
-
-                 <AboutTherapist business={business} commons={commons}/>
-
+                <AboutTherapist business={business} commons={commons}/>
                 <Services business={business} commons={commons}/>
-
-               
-
                 <Approach business={business} commons={commons}/>
 
                 <HowItWorks business={business} commons={commons}/>

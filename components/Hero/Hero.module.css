@@ -31,7 +31,7 @@
       rgba(251, 250, 247, 0.03) 55%,
       rgba(237, 243, 239, 0.4) 100%
     ),
-    url("/images/welcomeBG.png");
+    url("/images/here-bg.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

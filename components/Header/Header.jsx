@@ -1,10 +1,10 @@
+
 "use client";
 
 import { useState } from "react";
 import styles from "./Header.module.css";
 import { GiMountains } from "react-icons/gi";
 import { IoIosArrowDroprightCircle } from "react-icons/io";
-
 
 export default function Header({ business, commons }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -14,7 +14,7 @@ export default function Header({ business, commons }) {
   };
 
   return (
-    <header className={styles.header}>
+    <header className={`${styles.header} ${menuOpen ? styles.headerOpen : ""}`}>
       <div className={styles.container}>
         <div className={styles.inner}>
           {/* BRAND */}
@@ -46,7 +46,9 @@ export default function Header({ business, commons }) {
           {/* DESKTOP CTA */}
           <a href="#contact" className={styles.cta}>
             Schedule a consultation
-            <span><IoIosArrowDroprightCircle /></span>
+            <span>
+              <IoIosArrowDroprightCircle />
+            </span>
           </a>
 
           {/* MOBILE MENU BUTTON */}
@@ -79,9 +81,15 @@ export default function Header({ business, commons }) {
             ))}
           </nav>
 
-          <a href="#contact" className={styles.mobileCta} onClick={closeMenu}>
+          <a
+            href="#contact"
+            className={styles.mobileCta}
+            onClick={closeMenu}
+          >
             Schedule a consultation
-            <span><IoIosArrowDroprightCircle /></span>
+            <span>
+              <IoIosArrowDroprightCircle />
+            </span>
           </a>
         </div>
       </div>

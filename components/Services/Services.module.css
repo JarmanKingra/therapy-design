@@ -1,21 +1,18 @@
-
 .services {
   position: relative;
-  padding: clamp(55px, 7vw, 100px) 0;
-  background: var(--color-background);
-  overflow: hidden;
-
-  /* background: var(--color-background); */
-
+  padding: clamp(68px, 8vw, 112px) 0;
+  background-color: var(--color-background, #f3f7f3);
   background-image:
-    linear-gradient(180deg,
-      rgba(251, 250, 247, 0) 0%,
-      rgba(251, 250, 247, 0.03) 55%,
-      rgba(237, 243, 239, 0.4) 100%),
+    linear-gradient(
+      180deg,
+      rgba(250, 251, 249, 0.78) 0%,
+      rgba(243, 247, 243, 0.92) 100%
+    ),
     url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjsihJrQLLTtvSF3KFG19qx8m8ROwFwhhtNgLSYZsUYS_xFKwQ_lTc03Q&s=10");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  overflow-x: clip;
 }
 
 .backgroundOverlay {
@@ -23,119 +20,338 @@
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background: var(--color-background);
-  opacity: 0.6;
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(218, 229, 219, 0.55),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 86% 78%,
+      rgba(214, 226, 215, 0.5),
+      transparent 45%
+    );
 }
 
 .container {
   position: relative;
   z-index: 1;
-  width: 70%;
-  max-width: 1180px;
+  width: min(1240px, 90%);
   margin: 0 auto;
 }
 
-/* HEADING */
+/* HEADER */
 
 .heading {
-  max-width: 760px;
-  margin: 0 0 clamp(45px, 6vw, 78px);
+  max-width: 720px;
+  margin: 0 0 clamp(44px, 5.5vw, 68px);
 }
 
 .eyebrow {
-  margin: 0;
-  color: var(--color-accent);
-  font-size: 12px;
+  margin: 0 0 10px;
+  color: var(--color-accent, #b38067);
+  font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.28em;
-  line-height: 1.6;
+  letter-spacing: 0.2em;
+  line-height: 1.5;
   text-transform: uppercase;
 }
 
 .heading h2 {
-  max-width: 720px;
-  margin: 15px 0 20px;
-  color: var(--color-primary-dark);
-  font-size: clamp(36px, 4.3vw, 58px);
+  margin: 0 0 14px;
+  color: var(--color-primary-dark, #1a3b31);
+  /* font-family: var(--font-display, "Patrick Hand", cursive); */
+  font-size: clamp(2.25rem, 4.1vw, 3.35rem);
   font-weight: 400;
   line-height: 1.08;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.015em;
   text-wrap: balance;
 }
 
 .description {
-  max-width: 620px;
   margin: 0;
-  color: var(--color-text-muted);
-  font-size: clamp(16px, 1.35vw, 20px);
-  line-height: 1.75;
+  max-width: 600px;
+  color: var(--color-text-muted, #5a6a63);
+  font-size: clamp(0.95rem, 1.15vw, 1.0625rem);
+  line-height: 1.65;
 }
 
-/* ALTERNATING SERVICE ROWS */
+/* FOUR SPECIMEN PIECES */
 
-.list {
+.specimenField {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 28px);
+  align-items: start;
+  padding-top: 14px;
+}
+
+.piece {
+  position: relative;
+  border-radius: 10px;
+  box-shadow:
+    0 14px 26px rgba(26, 59, 49, 0.08),
+    0 2px 6px rgba(26, 59, 49, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.piece:hover {
+  box-shadow: 0 22px 38px rgba(26, 59, 49, 0.13);
+}
+
+/* 01: VELLUM SLEEVE + CREAM SHEET */
+
+.pieceVellum {
+  background-color: rgba(252, 250, 245, 0.72);
+  backdrop-filter: blur(2px);
+  border: 1px solid rgba(190, 186, 174, 0.55);
+  padding: 12px;
+  transform: rotate(-3.2deg) translateY(8px);
+}
+
+.pieceVellum:hover {
+  transform: rotate(-1.8deg) translateY(0px);
+}
+
+.pieceVellum .pieceBody {
+  background-color: #f6f1e6;
+  border-radius: 6px;
+  padding: 20px 16px 22px;
+}
+
+/* 02: TORN FIELD NOTE */
+
+.pieceTorn {
+  background-color: #f4eee1;
+  border: 1px solid rgba(176, 166, 146, 0.45);
+  border-radius: 4px 12px 6px 10px;
+  padding: 24px 18px 22px;
+  transform: rotate(1.8deg) translateY(20px);
+}
+
+.pieceTorn:hover {
+  transform: rotate(0.6deg) translateY(12px);
+}
+
+/* 03: SPECIMEN INDEX CARD */
+
+.pieceCard {
+  background-color: #f6f0e4;
+  border: 1px solid rgba(172, 162, 142, 0.45);
+  border-radius: 12px;
+  padding: 24px 18px 22px;
+  transform: rotate(-1.6deg) translateY(-6px);
+}
+
+.pieceCard:hover {
+  transform: rotate(-0.5deg) translateY(-14px);
+}
+
+.pieceCard::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 66px;
+  height: 36px;
+  border-top: 1px solid rgba(164, 154, 134, 0.45);
+  border-right: 1px solid rgba(164, 154, 134, 0.45);
+  pointer-events: none;
+}
+
+/* 04: KRAFT / LINEN ENVELOPE */
+
+.pieceEnvelope {
+  background: linear-gradient(160deg, #efe7d6 0%, #e5dac3 100%);
+  border: 1px solid rgba(166, 154, 132, 0.5);
+  border-radius: 10px;
+  padding: 24px 18px 22px;
+  transform: rotate(3.4deg) translateY(16px);
+}
+
+.pieceEnvelope:hover {
+  transform: rotate(1.8deg) translateY(8px);
+}
+
+.pieceEnvelope::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 44px;
+  background: linear-gradient(
+    to top right,
+    rgba(218, 206, 182, 0.65) 49%,
+    transparent 50%
+  ),
+  linear-gradient(
+    to top left,
+    rgba(218, 206, 182, 0.65) 49%,
+    transparent 50%
+  );
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  pointer-events: none;
+}
+
+/* TAPE, CLIP, PIN & TWINE */
+
+.tape {
+  position: absolute;
+  width: 66px;
+  height: 18px;
+  background-color: rgba(166, 186, 164, 0.68);
+  border-left: 1px dashed rgba(255, 255, 255, 0.6);
+  border-right: 1px dashed rgba(255, 255, 255, 0.6);
+  pointer-events: none;
+  z-index: 6;
+}
+
+.tapeVellumTop {
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-4deg);
+}
+
+.tapeLeafStrip {
+  top: 76px;
+  right: -6px;
+  width: 44px;
+  transform: rotate(22deg);
+}
+
+.tapeStemAnchor {
+  bottom: 136px;
+  right: -2px;
+  width: 34px;
+  height: 14px;
+  transform: rotate(-38deg);
+}
+
+.clipTopCenter {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%) rotate(12deg);
+  pointer-events: none;
+  z-index: 7;
+}
+
+.paperclip {
+  width: 24px;
+  height: 54px;
+}
+
+.brassPin {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 24px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #b69956 0%, #7d6632 100%);
+  box-shadow: 0 3px 6px rgba(26, 59, 49, 0.25);
+  pointer-events: none;
+  z-index: 7;
+}
+
+.twineBand {
+  position: absolute;
+  left: -8px;
+  right: -8px;
+  bottom: 142px;
+  height: 5px;
+  border-top: 2px dashed rgba(154, 134, 98, 0.78);
+  border-bottom: 1px solid rgba(132, 114, 80, 0.45);
+  transform: rotate(3deg);
+  pointer-events: none;
+  z-index: 6;
+}
+
+.botanicalAccent {
+  position: absolute;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.botanicalRightOver {
+  top: 74px;
+  right: -18px;
+  transform: rotate(14deg);
+}
+
+.botanicalTopRight {
+  top: 10px;
+  right: 4px;
+}
+
+.botanicalRightEdge {
+  top: 78px;
+  right: -8px;
+}
+
+.specimenSvg {
+  width: 70px;
+  height: 92px;
+}
+
+/* BODY & ORGANIC PHOTO CUTOUTS */
+
+.pieceBody {
+  position: relative;
+  z-index: 4;
   display: flex;
   flex-direction: column;
-  gap: clamp(60px, 7vw, 100px);
-}
-
-.item {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
-  gap: clamp(28px, 4vw, 65px);
+  text-align: center;
 }
 
-/* First row: text left, image right */
-.item .content {
-  grid-column: 1;
-  grid-row: 1;
-  /* background-color: var(--color-background); */
+.number {
+  display: inline-block;
+  margin-bottom: 2px;
+  color: var(--color-accent, #b38067);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  align-self: flex-start;
+  /* border: 2px solid red; */
 }
 
-.item .imageWrap {
-  grid-column: 2;
-  grid-row: 1;
+.cardTitle {
+  margin: 0 0 14px;
+  color: var(--color-primary-dark, #1a3b31);
+  /* font-family: var(--font-display, "Patrick Hand", cursive); */
+  font-size: clamp(1.375rem, 1.7vw, 1.625rem);
+  font-weight: 400;
+  line-height: 1.15;
 }
 
-/* Second row: image left, text right */
-.reverse {
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-}
-
-.reverse .imageWrap {
-  grid-column: 1;
-}
-
-.reverse .content {
-  grid-column: 2;
-}
-
-.reverse .imageWrap {
-  order: 0;
-}
-
-.reverse .content {
-  order: 1;
-}
-
-/* ORGANIC IMAGE SHAPES */
-
-.imageWrap {
-  position: relative;
+.photoCutout {
   width: 100%;
-  height: clamp(250px, 25vw, 370px);
-  min-width: 0;
+  aspect-ratio: 16 / 10;
+  margin-bottom: 16px;
   overflow: hidden;
-  background: color-mix(in srgb,
-      var(--color-background) 88%,
-      var(--color-primary-dark) 12%);
-  border-radius: 48% 52% 43% 57% / 43% 39% 61% 57%;
-  box-shadow: 5px 10px 80px rgb(77, 88, 52, 0.5);
+  background-color: #e6ede7;
+  box-shadow: 0 6px 14px rgba(26, 59, 49, 0.1);
 }
 
-.item:nth-child(even) .imageWrap {
-  border-radius: 53% 47% 55% 45% / 42% 51% 49% 58%;
+.frameArch {
+  border-radius: 50% 50% 18px 18px / 42% 42% 14px 14px;
+}
+
+.framePebble {
+  border-radius: 58% 42% 46% 54% / 52% 48% 52% 48%;
+}
+
+.frameOval {
+  border-radius: 50%;
+  aspect-ratio: 16 / 11;
+}
+
+.frameWindow {
+  border-radius: 68% 68% 8px 8px / 58% 58% 8px 8px;
 }
 
 .image {
@@ -143,163 +359,131 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 600ms ease;
+  transition: transform 0.5s ease;
 }
 
-.item:hover .image {
-  transform: scale(1.035);
+.piece:hover .image {
+  transform: scale(1.04);
 }
 
-/* SERVICE TEXT */
-
-.content {
-  min-width: 0;
-  max-width: 540px;
-  padding: 12px 0;
+.cardText {
+  margin: 0 0 16px;
+  color: var(--color-text-muted, #5a6a63);
+  font-size: 0.84375rem;
+  line-height: 1.55;
+  max-width: 24ch;
 }
 
-.number {
-  display: inline-block;
-  margin-bottom: 20px;
-  color: var(--color-accent);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
+.exploreLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--color-primary-dark, #1a3b31);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(26, 59, 49, 0.35);
+  padding-bottom: 2px;
+  transition: gap 0.2s ease, border-color 0.2s ease;
 }
 
-.content h3 {
-  margin: 0 0 18px;
-  color: var(--color-primary-dark);
-  font-size: clamp(28px, 2.5vw, 40px);
-  font-weight: 400;
-  line-height: 1.16;
-  letter-spacing: -0.025em;
-  text-wrap: balance;
+.exploreLink:hover {
+  gap: 9px;
+  border-color: var(--color-primary-dark, #1a3b31);
 }
 
-.content p {
-  max-width: 520px;
+/* BOTTOM CONSULTATION CTA */
+
+.bottomCta {
+  margin-top: clamp(48px, 6vw, 68px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px 20px;
+  text-align: center;
+}
+
+.ctaPrompt {
   margin: 0;
-  color: var(--color-text-muted);
-  font-size: clamp(16px, 1.3vw, 19px);
-  line-height: 1.75;
+  color: var(--color-text-muted, #5a6a63);
+  font-size: 0.9375rem;
 }
 
-/* SERVICES WITHOUT IMAGES */
-
-.fullWidth {
-  grid-column: 1 / -1;
-  max-width: 720px;
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 24px;
+  border-radius: 999px;
+  background-color: var(--color-primary-dark, #1a3b31);
+  color: #fafbf9;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(26, 59, 49, 0.16);
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
-/* TABLET */
-
-@media (max-width: 1000px) {
-  .container {
-    width: 84%;
-  }
-
-  .item,
-  .reverse {
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    gap: 30px;
-  }
-
-  .imageWrap {
-    height: 290px;
-  }
-
-  .content h3 {
-    font-size: clamp(26px, 3vw, 34px);
-  }
+.ctaButton:hover {
+  transform: translateY(-1px);
+  background-color: #132c24;
 }
 
-/* MOBILE */
+.ctaSecondary {
+  color: var(--color-text-muted, #5a6a63);
+  font-size: 0.875rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.ctaSecondary:hover {
+  color: var(--color-primary-dark, #1a3b31);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+  .specimenField {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+  }
+
+  .pieceVellum,
+  .pieceTorn,
+  .pieceCard,
+  .pieceEnvelope {
+    transform: none;
+  }
+
+  .pieceVellum:hover,
+  .pieceTorn:hover,
+  .pieceCard:hover,
+  .pieceEnvelope:hover {
+    transform: translateY(-4px);
+  }
+}
 
 @media (max-width: 649px) {
   .services {
-    padding: 52px 0 60px;
+    padding: 56px 0 64px;
   }
 
   .container {
-    width: calc(100% - 40px);
-    max-width: 480px;
+    width: calc(100% - 36px);
   }
 
-  .heading {
-    margin-bottom: 38px;
-  }
-
-  .heading h2 {
-    margin: 12px 0 15px;
-    font-size: clamp(34px, 9vw, 43px);
-    line-height: 1.1;
-  }
-
-  .description {
-    font-size: 16px;
-    line-height: 1.7;
-  }
-
-  .list {
-    gap: 48px;
-  }
-
-  .item,
-  .reverse {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 23px;
-  }
-
-  /* KEEP IMAGE ABOVE TEXT ON MOBILE */
-
-  .reverse .imageWrap,
-  .reverse .content {
-    order: initial;
-  }
-
-  .imageWrap {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1 / 0.82;
-    border-radius: 45% 55% 43% 57% / 42% 40% 60% 58%;
-  }
-
-  .item:nth-child(even) .imageWrap {
-    border-radius: 55% 45% 52% 48% / 43% 51% 49% 57%;
-  }
-
-  .content {
-    max-width: none;
-    padding: 0 2px;
-  }
-
-  .number {
-    margin-bottom: 12px;
-  }
-
-  .content h3 {
-    margin-bottom: 12px;
-    font-size: 29px;
-    line-height: 1.2;
-  }
-
-  .content p {
-    font-size: 16px;
-    line-height: 1.75;
-  }
-
-  .fullWidth {
-    width: 100%;
+  .specimenField {
+    grid-template-columns: 1fr;
+    gap: 28px;
   }
 }
 
-/* ACCESSIBILITY */
-
 @media (prefers-reduced-motion: reduce) {
-  .image {
+  .piece,
+  .image,
+  .exploreLink,
+  .ctaButton {
     transition: none;
   }
 }
