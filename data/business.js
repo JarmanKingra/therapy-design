@@ -24,8 +24,8 @@ export const commons = {
 
   navigation: [
     { label: "About", href: "#about" },
-    { label: "How I help", href: "#services" },
-    
+    { label: "Services", href: "#services" },
+    // { label: "Fees", href: "#fees" },
     { label: "Approach", href: "#approach" },
     { label: "FAQs", href: "#faq" },
   ],
@@ -194,7 +194,7 @@ export const commons = {
       detail: "per session",
     },
     notes: [
-      "Telehealth available for clients located in Texas.",
+      "Telehealth available for clients.",
       "Limited reduced-fee spaces may be available.",
       "Superbills are available for clients using out-of-network benefits.",
       "Payment is collected at the time of service.",
@@ -303,6 +303,69 @@ export const businesses = {
         text: "Read more about Hannah",
         href: "https://www.linkedin.com/in/hannah-k-therapy/",
       },
+    },
+  },
+
+  "iris-counseling": {
+    slug: "iris-mcfee-counseling",
+
+    brand: {
+      name: "Iris McFee Counseling",
+      shortName: "McFee",
+      tagline: "A softer place to begin.",
+    },
+
+    contact: {
+      phone: "07717077131",
+      email: "iris.mcfee@ntlworld.com",
+      city: "Kilbarchan, Scotland",
+      address: "United Kingdom",
+      bookingUrl: "#contact",
+    },
+
+    therapist: {
+      name: "Iris McFee, CBT",
+      image: "https://media.licdn.com/dms/image/v2/D4E22AQE4d61V-pjKsQ/feedshare-shrink_1280/B4EZf_6VVEHgAk-/0/1752345173350?e=1799280000&v=beta&t=hjwBQ1qWmOwaQ7BBnd0WDmgtQCFjh-rOU9Fz8Srr0Lo",
+      cta: {
+        text: "Read more about Iris",
+        href: "https://www.linkedin.com/in/iris-mcfee-80b6b022a/",
+      },
+    },
+    services: {
+  eyebrow: "How I can help",
+  title: "Support for the things that can quietly take over your life.",
+  description:
+    "Therapy is tailored to you rather than forcing your experience into a checklist.",
+  items: [
+    {
+      title: "Complex trauma & shame",
+      text: "Work through lingering trauma and deep self-criticism at a steady, trauma-informed pace.",
+      icon: "01",
+      image:
+        "https://img.magnific.com/free-photo/zen-meditation-stones-balanced-water-with-bamboo-soft-lighting_84443-91404.jpg?semt=ais_hybrid&w=740&q=80",
+    },
+    {
+      title: "Anxiety & burnout",
+      text: "Ease chronic stress, racing thoughts, and exhaustion when you look fine outside but feel drained within.",
+      icon: "02",
+      image:
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyzeKuPDkNszZXgI2yhAQ2KcKfWzT2h0AnJhOHYDJ6euk06tgxpcowF8c&s=10",
+    },
+    {
+      title: "Nervous system & SSP",
+      text: "Combine CBT with Safe and Sound Protocol listening support to step out of chronic survival mode.",
+      icon: "03",
+      image:
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReyh9lXVAmOdR6e4l9mwbVSpA9MSwsELtnBi56a4hN70tK5PZxxSvyIsQ&s=10",
+    },
+    {
+      title: "Depression & emotional strain",
+      text: "Navigate low mood, emotional overwhelm, and unhelpful habits with practical, grounded care.",
+      icon: "04",
+      image:
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR84SGJEAGok8EOW-0mad0rZRJ-QTkpkUci5HMjLRz2svrSJwnbRzjESmku&s=10",
+    },
+  ],
     },
   },
 

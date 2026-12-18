@@ -156,9 +156,9 @@ function WirePaperclip() {
   );
 }
 
-export default function Services({ commons }) {
+export default function Services({ commons, business }) {
   const section = commons?.services || {};
-  const items = section.items || [];
+  const items = business?.services?.items?.length ? business.services.items : section.items || [];
   const cta = { ...DEFAULT_CTA, ...(section.cta || {}) };
 
   const pieceStyles = [
@@ -180,7 +180,9 @@ export default function Services({ commons }) {
 
       <div className={styles.container}>
         <header className={styles.heading}>
-          {section.eyebrow && <p className={styles.eyebrow}>{section.eyebrow}</p>}
+          {section.eyebrow && (
+            <p className={styles.eyebrow}>{section.eyebrow}</p>
+          )}
           {section.title && <h2>{section.title}</h2>}
           {section.description && (
             <p className={styles.description}>{section.description}</p>
