@@ -369,4 +369,31 @@ export const businesses = {
     },
   },
 
+  "ian-smith-counseling": {
+    slug: "ian-smith-counseling",
+
+    brand: {
+      name: "Ian Smith Counseling",
+      shortName: "Ian Smith",
+      tagline: "A softer place to begin.",
+    },
+
+    contact: {
+      phone: "7595599591",
+      email: "iansmith663@gmail.com",
+      city: "Liverpool, Merceyside",
+      address: "United Kingdom",
+      bookingUrl: "#contact",
+    },
+
+    therapist: {
+      name: "Ian Smith, MBACP",
+      image: "https://media.licdn.com/dms/image/v2/D4E22AQG2hbBA2Uibcw/feedshare-shrink_800/B4EZjtgZdgHgAs-/0/1756331353729?e=1799280000&v=beta&t=Ntst_-AdlwpT2z0cxaq7IQyoKpQBzmBVNJer_03gV_E",
+      cta: {
+        text: "Read more about Ian",
+        href: "https://www.thegeektherapist.co.uk/about",
+      },
+    },
+  },
+
 };
