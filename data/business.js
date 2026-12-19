@@ -1,11 +1,3 @@
-const female =
-  "https://louiserosephotography.com/wp-content/uploads/2025/03/headshots-for-a-therapist-in-london-11.jpg";
-
-const male =
-  "https://louiserosephotography.com/wp-content/uploads/2025/03/headshots-for-a-therapist-in-london-11.jpg";
-
-const emma =
-  "https://lh3.googleusercontent.com/grass-cs/AABkmLfS1Vcb0kFNDXxr2SlJJDcQ0Pbuqtg3AaBPe4jK5jN7qnUfDZuoY97XdHGpx2UpVpX39UzFFy_MNYKcTPlNK6f5qNRrBhp42UpbSLabFHpL6lOHuLwmOqruFONOK9m1jd_d0S4Phw=w408-h612-k-no";
 
 export const commons = {
   seo: {
@@ -392,6 +384,33 @@ export const businesses = {
       cta: {
         text: "Read more about Ian",
         href: "https://www.thegeektherapist.co.uk/about",
+      },
+    },
+  },
+
+  "erica-krutzen-counseling": {
+    slug: "erica-krutzen-counseling",
+
+    brand: {
+      name: "Erica Krutzen Counseling",
+      shortName: "Erica Krutzen",
+      tagline: "A softer place to begin.",
+    },
+
+    contact: {
+      phone: "1234567890",
+      email: "ekrutzen@yahoo.ca",
+      city: "Greater Vancouver",
+      address: "Canada ",
+      bookingUrl: "#contact",
+    },
+
+    therapist: {
+      name: "Erica Krutzen, MBACP",
+      image: "https://images.squarespace-cdn.com/content/v1/56eb140445bf21d47e8b7870/1461899872976-NODRTAGE72ID0FT48AJT/image-asset.jpeg?format=750w",
+      cta: {
+        text: "Read more about Erica",
+        href: "https://www.linkedin.com/in/erica-krutzen-31208b19/",
       },
     },
   },
