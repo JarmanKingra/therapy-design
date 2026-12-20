@@ -378,7 +378,7 @@ export const businesses = {
       },
     },
   },
-  " jophillips-counseling": {
+  "jophillips-counseling": {
     slug: " jophillips-counseling",
 
     brand: {
