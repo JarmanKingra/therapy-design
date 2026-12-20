@@ -278,6 +278,7 @@ export const businesses = {
       name: "Hannah Kosky Counseling",
       shortName: "Hannah Kosky",
       tagline: "A softer place to begin.",
+      logo: "/images/BrandLogo/hkt.png"
     },
 
     contact: {

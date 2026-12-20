@@ -13,7 +13,12 @@ export default function Footer({ business }) {
         <div className={styles.top}>
           <div className={styles.brandArea}>
             <a href="#" className={styles.brand}>
-              <span className={styles.mark}><GiMountains /></span>
+              
+              {business.brand.logo ? <span>
+              <img className={styles.brandImage} src={business.brand.logo} alt="" srcset="" />
+            </span>
+            :
+            <span className={styles.mark}><GiMountains /></span>}
 
               <span className={styles.brandText}>
                 <strong>{brand.name}</strong>

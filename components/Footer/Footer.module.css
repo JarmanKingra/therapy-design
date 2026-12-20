@@ -124,6 +124,13 @@
   text-transform: uppercase;
 }
 
+.brandImage{
+  height: 60px;
+  /* border-radius: 50%; */
+  border-radius: 20px;
+  /* opacity: 0.5; */
+}
+
 .column a,
 .column span {
   width: fit-content;

@@ -23,9 +23,13 @@ export default function Header({ business, commons }) {
             aria-label={business.brand.name}
             onClick={closeMenu}
           >
+            {business.brand.logo ? <span>
+              <img className={styles.brandImage} src={business.brand.logo} alt="" srcset="" />
+            </span>
+            :
             <span className={styles.logo}>
               <GiMountains />
-            </span>
+            </span>}
 
             <span className={styles.brandText}>
               <strong>{business.brand.shortName}</strong>
