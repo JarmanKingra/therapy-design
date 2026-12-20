@@ -324,43 +324,7 @@ export const businesses = {
         href: "https://www.linkedin.com/in/iris-mcfee-80b6b022a/",
       },
     },
-    services: {
-  eyebrow: "How I can help",
-  title: "Support for the things that can quietly take over your life.",
-  description:
-    "Therapy is tailored to you rather than forcing your experience into a checklist.",
-  items: [
-    {
-      title: "Complex trauma & shame",
-      text: "Work through lingering trauma and deep self-criticism at a steady, trauma-informed pace.",
-      icon: "01",
-      image:
-        "https://img.magnific.com/free-photo/zen-meditation-stones-balanced-water-with-bamboo-soft-lighting_84443-91404.jpg?semt=ais_hybrid&w=740&q=80",
     },
-    {
-      title: "Anxiety & burnout",
-      text: "Ease chronic stress, racing thoughts, and exhaustion when you look fine outside but feel drained within.",
-      icon: "02",
-      image:
-        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyzeKuPDkNszZXgI2yhAQ2KcKfWzT2h0AnJhOHYDJ6euk06tgxpcowF8c&s=10",
-    },
-    {
-      title: "Nervous system & SSP",
-      text: "Combine CBT with Safe and Sound Protocol listening support to step out of chronic survival mode.",
-      icon: "03",
-      image:
-        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReyh9lXVAmOdR6e4l9mwbVSpA9MSwsELtnBi56a4hN70tK5PZxxSvyIsQ&s=10",
-    },
-    {
-      title: "Depression & emotional strain",
-      text: "Navigate low mood, emotional overwhelm, and unhelpful habits with practical, grounded care.",
-      icon: "04",
-      image:
-        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR84SGJEAGok8EOW-0mad0rZRJ-QTkpkUci5HMjLRz2svrSJwnbRzjESmku&s=10",
-    },
-  ],
-    },
-  },
 
   "ian-smith-counseling": {
     slug: "ian-smith-counseling",
@@ -388,7 +352,6 @@ export const businesses = {
       },
     },
   },
-
   "erica-krutzen-counseling": {
     slug: "erica-krutzen-counseling",
 
@@ -415,5 +378,30 @@ export const businesses = {
       },
     },
   },
+  " jophillips-counseling": {
+    slug: " jophillips-counseling",
 
-};
+    brand: {
+      name: "Joanne Phillips Counseling",
+      shortName: "Joanne Phillips",
+      tagline: "A softer place to begin.",
+    },
+
+    contact: {
+      phone: "7910322851",
+      email: " jophillips821@yahoo.com",
+      city: "Leeds",
+      address: "United Kingdom ",
+      bookingUrl: "#contact",
+    },
+
+    therapist: {
+      name: "Joanne Phillips, MBACP",
+      image: "https://bacpweblive.blob.core.windows.net/profileimage/030436e4-b482-4600-99ea-1f1fff868d7f.jpeg",
+      cta: {
+        text: "Read more about Joanne",
+        href: "https://www.linkedin.com/in/jo-phillips-63600a221/",
+      },
+    },
+  },
+}
